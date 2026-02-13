@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-HEGF050615MPLRNTA3
+HEGF050615MPLRNTA3
